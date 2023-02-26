@@ -25,7 +25,7 @@ Topics:
 * Cleared up how to submit
 
 Actions going forward:
-Finish write first submission report
+* Finish write first submission report
 
 **Meeting #3 - Jan 28th, 2023 4:00 PM ~ 4:30 PM**
 Attendees:
@@ -37,5 +37,29 @@ Topics:
 * Formatted the document for submission
 
 Actions going forward:
-Final Submission
-Set up for milestone 2
+* Final Submission
+* Set up for milestone 2
+
+**Meeting #4 - Feb 23rd 2023 1:45 PM ~ 2:00 PM**
+Attendees:
+The whole team was there
+
+Topics:
+* 2nd meeting with TA
+* Talked about vision document
+* Asked the questions that we had
+
+Actions going forward:
+* Distribute Tasks for vision document
+
+**Meeting #5 - Feb 26th 2023 3:00 PM ~ 3:30 PM**
+Attendees:
+The whole team was there
+
+Topics:
+* Distributed tasks for vision document
+* Explained everything that we needed to do to complete vision document
+* Set up meeting for final submission of vision document
+
+Actions going forward:
+* Finalize and submit vision document

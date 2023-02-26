@@ -1,7 +1,7 @@
 The meeting minutes of our group are going to be added here every time we hold a meeting.
 
 **Meeting #1 - Jan 22nd, 2023 4:00 PM ~ 4:40 PM**
-Attendees
+Attendees:
 The whole team managed to make it for this one.
 
 Topics:
@@ -16,7 +16,7 @@ Write the report
 Keep updating the GitHub
 
 **Meeting #2 - Jan 26th, 2023 3:45 PM ~ 4:00 PM**
-Attendees
+Attendees:
 Whole team was there
 
 Topics:
@@ -28,7 +28,7 @@ Actions going forward:
 Finish write first submission report
 
 **Meeting #3 - Jan 28th, 2023 4:00 PM ~ 4:30 PM**
-Attendees
+Attendees:
 The whole team was there
 
 Topics:

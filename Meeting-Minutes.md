@@ -63,3 +63,14 @@ Topics:
 
 Actions going forward:
 * Finalize and submit vision document
+
+**Meeting #6 - March 4th 2023 5:00 PM ~ 5:30 PM**
+Attendees:
+The whole team was there
+
+Topics:
+* Went over vision document to see if anyone had issues with tasks
+* Discussed any questions we had about submission
+
+Actions going forward:
+* Format and submit vision document

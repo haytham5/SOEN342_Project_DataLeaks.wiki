@@ -74,3 +74,15 @@ Topics:
 
 Actions going forward:
 * Format and submit vision document
+
+**Meeting #7 - March 26th 2023 3:00 PM ~ 3:30 PM**
+Attendees:
+Victor, Philippe, Vithujanan and Kevin
+
+Topics:
+* Went over tasks that have to be done from group submission and presentation
+* Marked down any questions we had for the TA
+* Next meeting will be after the TA meeting
+
+Actions going forward:
+* Prepare reports and presentatin
